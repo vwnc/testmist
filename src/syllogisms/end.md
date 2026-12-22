@@ -7,6 +7,6 @@ minor: "Wealth is sought for something else."
 conclusion: "Wealth is not man’s last end."
 mood: "Celarent"
 source: "Summa I-II, q. 2, a. 1"
-checked: false
+checked: true
 ---
 Natural wealth supports nature, and money buys natural wealth. Both are for man, not man for them.

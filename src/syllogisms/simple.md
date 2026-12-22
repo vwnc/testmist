@@ -7,6 +7,6 @@ minor: "God is not posterior to something."
 conclusion: "God is not composite."
 mood: "Camestres"
 source: "Summa I, q. 3, a. 7"
-checked: false
+checked: true
 ---
 Every composite depends on its components. God is the first being, so he depends on nothing.

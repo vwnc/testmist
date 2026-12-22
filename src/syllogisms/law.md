@@ -7,6 +7,6 @@ minor: "Law is a rule and measure of human acts."
 conclusion: "Law belongs to reason."
 mood: "Barbara"
 source: "Summa I-II, q. 90, a. 1"
-checked: false
+checked: true
 ---
 Reason orders things to the end, which is the first principle in matters of action.

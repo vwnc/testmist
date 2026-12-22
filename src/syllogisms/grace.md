@@ -8,6 +8,6 @@ conclusion: "Eternal life is not attainable by human nature alone."
 mood: "Celarent"
 source: "Summa I-II, q. 109, a. 5"
 related: molina
-checked: false
+checked: true
 ---
 Acts leading to an end must be proportioned to it.

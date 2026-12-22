@@ -8,6 +8,6 @@ conclusion: "The intellectual soul is subsistent."
 mood: "Barbara"
 source: "Summa I, q. 75, a. 2"
 related: brain
-checked: false
+checked: true
 ---
 A thing operates as it exists. The minor is proved from the intellect’s openness to all bodies.

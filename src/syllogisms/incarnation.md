@@ -7,6 +7,6 @@ minor: "Communicating itself to others belongs to the notion of goodness."
 conclusion: "Communicating itself to others is fitting to God."
 mood: "Barbara"
 source: "Summa III, q. 1, a. 1"
-checked: false
+checked: true
 ---
 This proves fittingness, not necessity. The highest good communicates itself in the highest way.

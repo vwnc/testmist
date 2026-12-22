@@ -8,6 +8,6 @@ conclusion: "Some things in the world are moved by another."
 mood: "Darii"
 source: "Summa I, q. 2, a. 3"
 related: regress
-checked: false
+checked: true
 ---
 The minor is evident to the senses. The major is proved from act and potency.
