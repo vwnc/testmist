@@ -1,0 +1,210 @@
+[
+  {
+    "title": "Summa theologiae",
+    "author": "St. Thomas Aquinas",
+    "date": "1265–1273",
+    "kind": "st-thomas",
+    "topics": [
+      "general"
+    ]
+  },
+  {
+    "title": "Summa contra Gentiles",
+    "author": "St. Thomas Aquinas",
+    "date": "c. 1259–1265",
+    "kind": "st-thomas",
+    "topics": [
+      "god",
+      "creation",
+      "soul"
+    ]
+  },
+  {
+    "title": "De ente et essentia",
+    "author": "St. Thomas Aquinas",
+    "date": "c. 1252–1256",
+    "kind": "st-thomas",
+    "topics": [
+      "god",
+      "creation"
+    ]
+  },
+  {
+    "title": "De veritate",
+    "author": "St. Thomas Aquinas",
+    "date": "1256–1259",
+    "kind": "st-thomas",
+    "topics": [
+      "soul",
+      "grace"
+    ]
+  },
+  {
+    "title": "De malo",
+    "author": "St. Thomas Aquinas",
+    "date": "c. 1270",
+    "kind": "st-thomas",
+    "topics": [
+      "creation",
+      "morals"
+    ]
+  },
+  {
+    "title": "De unitate intellectus",
+    "author": "St. Thomas Aquinas",
+    "date": "1270",
+    "kind": "st-thomas",
+    "topics": [
+      "soul"
+    ]
+  },
+  {
+    "title": "Defensiones",
+    "author": "John Capreolus",
+    "date": "1409–1433",
+    "kind": "commentators",
+    "topics": [
+      "god",
+      "soul",
+      "grace"
+    ]
+  },
+  {
+    "title": "De nominum analogia",
+    "author": "Cajetan",
+    "date": "1498",
+    "kind": "commentators",
+    "topics": [
+      "god"
+    ]
+  },
+  {
+    "title": "Commentary on the Summa theologiae",
+    "author": "Cajetan",
+    "date": "1507–1522",
+    "kind": "commentators",
+    "topics": [
+      "general"
+    ]
+  },
+  {
+    "title": "Commentary on the Contra Gentiles",
+    "author": "Sylvester of Ferrara",
+    "date": "c. 1517",
+    "kind": "commentators",
+    "topics": [
+      "god",
+      "creation",
+      "soul"
+    ]
+  },
+  {
+    "title": "Commentary on the Prima Pars",
+    "author": "Domingo Báñez",
+    "date": "1584",
+    "kind": "commentators",
+    "topics": [
+      "god",
+      "grace"
+    ]
+  },
+  {
+    "title": "Cursus philosophicus",
+    "author": "John of St. Thomas",
+    "date": "1631–1635",
+    "kind": "commentators",
+    "topics": [
+      "creation",
+      "soul"
+    ]
+  },
+  {
+    "title": "Cursus theologicus",
+    "author": "John of St. Thomas",
+    "date": "from 1637",
+    "kind": "commentators",
+    "topics": [
+      "god",
+      "grace",
+      "christ"
+    ]
+  },
+  {
+    "title": "Cursus theologicus",
+    "author": "The Salmanticenses",
+    "date": "from 1631",
+    "kind": "commentators",
+    "topics": [
+      "morals",
+      "grace",
+      "christ"
+    ]
+  },
+  {
+    "title": "Summa Sancti Thomae",
+    "author": "Charles-René Billuart",
+    "date": "1746–1751",
+    "kind": "manuals",
+    "topics": [
+      "general"
+    ]
+  },
+  {
+    "title": "Elementa philosophiae",
+    "author": "Joseph Gredt",
+    "date": "from 1899",
+    "kind": "manuals",
+    "topics": [
+      "creation",
+      "soul",
+      "morals"
+    ]
+  },
+  {
+    "title": "Cursus philosophiae thomisticae",
+    "author": "Édouard Hugon",
+    "date": "from 1902",
+    "kind": "manuals",
+    "topics": [
+      "creation",
+      "soul"
+    ]
+  },
+  {
+    "title": "God: His Existence and His Nature",
+    "author": "Réginald Garrigou-Lagrange",
+    "date": "1914",
+    "kind": "modern-studies",
+    "topics": [
+      "god"
+    ]
+  },
+  {
+    "title": "Reality: A Synthesis of Thomistic Thought",
+    "author": "Réginald Garrigou-Lagrange",
+    "date": "1946",
+    "kind": "manuals",
+    "topics": [
+      "general"
+    ]
+  },
+  {
+    "title": "The Metaphysical Thought of Thomas Aquinas",
+    "author": "John F. Wippel",
+    "date": "2000",
+    "kind": "modern-studies",
+    "topics": [
+      "god",
+      "creation"
+    ]
+  },
+  {
+    "title": "Scholastic Metaphysics",
+    "author": "Edward Feser",
+    "date": "2014",
+    "kind": "manuals",
+    "topics": [
+      "creation"
+    ]
+  }
+]

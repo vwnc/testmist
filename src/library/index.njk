@@ -1,0 +1,9 @@
+---
+layout: base.njk
+title: Library
+section: library
+---
+{% import "macros.njk" as m %}
+{{ m.crumbs([], title) }}<h1>{{ title }}</h1>
+{{ m.pic(pictures,'zurbaran','right') }}<p>The works of St. Thomas, his commentators, and the manuals of the school. You can also see the <a href="/library/by-topic/">books by topic</a>.</p>
+{% for k in site.bookKinds %}<h2><a href="/library/{{ k.id }}/">{{ k.name }}</a></h2><ul class="plain">{% for b in books | where('kind', k.id) %}<li><i>{{ b.title }}</i>, {{ b.author }}</li>{% endfor %}</ul>{% endfor %}

@@ -1,0 +1,15 @@
+---
+layout: base.njk
+pagination:
+  data: site.bookKinds
+  size: 1
+  alias: k
+permalink: "/library/{{ k.id }}/"
+section: library
+eleventyComputed:
+  title: "{{ k.name }}"
+---
+{% import "macros.njk" as m %}
+{{ m.crumbs([['Library','/library/']], k.name) }}<h1>{{ k.name }}</h1>
+{% if k.id == 'commentators' %}{{ m.pic(pictures,'cajetan','right') }}{% endif %}
+{{ m.books(books | where('kind', k.id)) }}

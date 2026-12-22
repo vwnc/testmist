@@ -1,0 +1,10 @@
+---
+layout: base.njk
+title: Notes
+section: notes
+permalink: /notes/
+---
+{% import "macros.njk" as m %}
+{{ m.crumbs([], title) }}<h1>{{ title }}</h1>
+{{ m.pic(pictures,'cano','right') }}<p>Working notes, arranged by subject.</p>
+{% for c in site.noteCategories %}<h2><a href="/notes/{{ c.id }}/">{{ c.name }}</a></h2><ul class="plain">{% for n in collections.notes | where('category', c.id) %}<li><a href="{{ n.url }}">{{ n.data.title }}</a></li>{% endfor %}</ul>{% endfor %}

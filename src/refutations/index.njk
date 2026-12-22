@@ -1,0 +1,9 @@
+---
+layout: base.njk
+title: Refutations
+section: refutations
+---
+{% import "macros.njk" as m %}
+{{ m.crumbs([], title) }}<h1>{{ title }}</h1>
+{{ m.pic(pictures,'carafa','wide tall') }}
+<div class="grid">{% for k in site.refutationKinds %}<section><h2><a href="/refutations/{{ k.id }}/">{{ k.name }}</a></h2>{{ m.refs(collections.refutations | where('kind', k.id)) }}</section>{% endfor %}</div>

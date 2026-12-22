@@ -1,0 +1,10 @@
+---
+layout: base.njk
+title: Syllogisms
+section: syllogisms
+permalink: /syllogisms/
+---
+{% import "macros.njk" as m %}
+{{ m.crumbs([], title) }}<h1>{{ title }}</h1>
+{{ m.pic(pictures,'albert','right') }}<p>Arguments from St. Thomas in strict form, arranged by topic of debate.</p>
+{% for t in site.topics %}<h2><a href="/syllogisms/{{ t.id }}/">{{ t.name }}</a></h2><ul class="plain">{% for s in collections.syllogisms | where('topic', t.id) %}<li><a href="/syllogisms/{{ t.id }}/#{{ s.fileSlug }}">{{ s.data.title }}</a></li>{% endfor %}</ul>{% endfor %}

@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+{% import "macros.njk" as m %}
+{{ m.pic(pictures,'raphael','wide') }}
+<div class="grid">
+<section><h2><a href="/refutations/">Refutations</a></h2><ul class="plain">{% for r in collections.refutations | where('kind','answered') | limitTo(2) %}<li><a href="{{ r.url }}">{{ r.data.title }}</a></li>{% endfor %}{% for r in collections.refutations | where('kind','refuted') | limitTo(2) %}<li><a href="{{ r.url }}">{{ r.data.title }}</a></li>{% endfor %}</ul></section>
+<section><h2><a href="/syllogisms/">Syllogisms</a></h2><ul class="plain">{% for s in collections.syllogisms | limitTo(5) %}<li><a href="/syllogisms/{{ s.data.topic }}/#{{ s.fileSlug }}">{{ s.data.title }}</a></li>{% endfor %}</ul></section>
+<section><h2><a href="/library/">Library</a></h2><ul class="plain">{% for b in books | limitTo(5) %}<li><a href="/library/{{ b.kind }}/">{{ b.title }}</a>, {{ b.author }}</li>{% endfor %}</ul></section>
+<section><h2><a href="/notes/">Notes</a></h2><ul class="plain">{% for n in collections.notes | limitTo(5) %}<li><a href="{{ n.url }}">{{ n.data.title }}</a></li>{% endfor %}</ul></section>
+</div>

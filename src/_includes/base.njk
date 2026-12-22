@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} | {% endif %}{{ site.name }}</title>
+<meta name="description" content="{{ description or site.tagline }}">
+<link rel="stylesheet" href="/style.css">
+<script src="/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sheet">
+<header><a href="/"><img src="/img/header.jpg" alt="" width="96" height="112"></a><div><a class="name" href="/">{{ site.name }}</a><p>{{ site.tagline }}</p></div></header>
+<div class="cols">
+<div class="side"><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><div>
+<p class="h{% if page.url == '/' %} on{% endif %}"><a href="/">Home</a></p>
+<ul><li><a href="/about/"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About this site</a></li><li><a href="/search/"{% if page.url == '/search/' %} aria-current="page"{% endif %}>Search</a></li></ul>
+{% set sections = [['Refutations','refutations',site.refutationKinds],['Syllogisms','syllogisms',site.topics],['Library','library',site.bookKinds],['Notes','notes',site.noteCategories]] %}
+{% for s in sections %}<p class="h{% if section == s[1] %} on{% endif %}"><a href="/{{ s[1] }}/">{{ s[0] }}</a></p>
+<ul>{% for i in s[2] %}{% set u = '/' + s[1] + '/' + i.id + '/' %}<li><a href="{{ u }}"{% if page.url == u or (kind == i.id and section == s[1]) or (category == i.id and section == s[1]) %} aria-current="{{ 'page' if page.url == u else 'true' }}"{% endif %}>{{ i.name }}</a></li>{% endfor %}{% if s[1] == 'library' %}<li><a href="/library/by-topic/"{% if page.url == '/library/by-topic/' %} aria-current="page"{% endif %}>Books by topic</a></li>{% endif %}</ul>
+{% endfor %}</div></nav></div>
+<main id="main">
+{{ content | safe }}
+</main>
+</div>
+<footer><a href="/about/">About</a> <a href="/credits/">Picture credits</a></footer>
+</div>
+</body>
+</html>

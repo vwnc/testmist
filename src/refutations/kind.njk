@@ -1,0 +1,15 @@
+---
+layout: base.njk
+pagination:
+  data: site.refutationKinds
+  size: 1
+  alias: k
+permalink: "/refutations/{{ k.id }}/"
+section: refutations
+eleventyComputed:
+  title: "{{ k.name }}"
+---
+{% import "macros.njk" as m %}
+{{ m.crumbs([['Refutations','/refutations/']], k.name) }}<h1>{{ k.name }}</h1>
+{% if k.id == 'refuted' %}{{ m.pic(pictures,'cajluther','right') }}{% else %}{{ m.pic(pictures,'velazquez','right') }}{% endif %}<p>{{ k.intro }}</p>
+{% for t in site.topics %}{% set l = collections.refutations | where('kind', k.id) | where('topic', t.id) %}{% if l.length %}<h2>{{ t.name }}</h2>{{ m.refs(l) }}{% endif %}{% endfor %}

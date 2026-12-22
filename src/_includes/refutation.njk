@@ -1,0 +1,23 @@
+---
+layout: base.njk
+---
+{% import "macros.njk" as m %}{% set k = site.refutationKinds | named(kind) %}{% set t = site.topics | named(topic) %}
+{{ m.crumbs([['Refutations','/refutations/'],[k.name,'/refutations/' + kind + '/']], t.name) }}
+<h1>{{ title }}</h1>
+<p>{{ 'An objection from' if kind == 'answered' else 'A position held by' }}: {{ opponent }}</p>
+{{ m.draft(checked) }}
+<h2>{{ 'Objection' if kind == 'answered' else 'The position' }}</h2>
+<p class="drop">{{ objection }}</p>
+<p>The premise in dispute: <i>{{ denies }}.</i></p>
+<h2>On the contrary</h2>
+<p>{{ contrary }} <i>({{ contrarySource }})</i></p>
+<h2>I answer that</h2>
+<p><b>{{ answer }}.</b></p>
+{{ content | safe }}
+<h2>Sources</h2>
+<ul>{% for s in sources %}<li>{{ s }}</li>{% endfor %}</ul>
+{% set syls = collections.syllogisms | where('related', page.fileSlug) %}{% set notes = collections.notes | where('related', page.fileSlug) %}
+{% if syls.length or notes.length %}<h2>See also</h2>
+<ul>{% for s in syls %}<li>Syllogism: <a href="/syllogisms/{{ s.data.topic }}/#{{ s.fileSlug }}">{{ s.data.title }}</a></li>{% endfor %}{% for n in notes %}<li>Note: <a href="{{ n.url }}">{{ n.data.title }}</a></li>{% endfor %}</ul>{% endif %}
+{% set next = collections.refutations | where('kind', kind) | after(page.url) %}
+<p class="turn"><a href="/refutations/{{ kind }}/">‹ {{ k.name }}</a>{% if next %}<a href="{{ next.url }}">Next: {{ next.data.title }} ›</a>{% endif %}</p>

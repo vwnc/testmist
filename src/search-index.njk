@@ -1,0 +1,8 @@
+---
+permalink: /search.json
+eleventyExcludeFromCollections: true
+---
+[{% for r in collections.refutations %}{"t":{{ r.data.title | dump | safe }},"k":"Refutation","u":{{ r.url | htmlBaseUrl | dump | safe }},"x":{{ [r.data.opponent, r.data.objection, r.data.denies, r.data.contrary, r.data.contrarySource, r.data.answer, r.content | striptags, r.data.sources | join(' ')] | join(' ') | dump | safe }}},{% endfor %}
+{% for s in collections.syllogisms %}{"t":{{ s.data.title | dump | safe }},"k":"Syllogism","u":{{ ('/syllogisms/' + s.data.topic + '/#' + s.fileSlug) | htmlBaseUrl | dump | safe }},"x":{{ [s.data.major, s.data.minor, s.data.conclusion, s.data.source, s.data.mood, s.content | striptags] | join(' ') | dump | safe }}},{% endfor %}
+{% for n in collections.notes %}{"t":{{ n.data.title | dump | safe }},"k":"Note","u":{{ n.url | htmlBaseUrl | dump | safe }},"x":{{ n.content | striptags | dump | safe }}},{% endfor %}
+{% for b in books %}{"t":{{ b.title | dump | safe }},"k":"Book","u":{{ ('/library/' + b.kind + '/') | htmlBaseUrl | dump | safe }},"x":{{ [b.author, b.date] | join(' ') | dump | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]

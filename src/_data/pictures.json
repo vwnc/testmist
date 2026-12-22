@@ -1,0 +1,13 @@
+{
+  "raphael": { "caption": "Raphael, The Disputation of the Holy Sacrament", "w": 1600, "h": 612, "credit": "Public domain, via Wikimedia Commons. Cropped." },
+  "carafa": { "caption": "Filippino Lippi, The Triumph of St. Thomas over the Heretics", "w": 960, "h": 719, "credit": "Photograph by Peter1936F, via Wikimedia Commons.", "licence": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/" },
+  "zurbaran": { "caption": "Zurbarán, St. Bonaventure and St. Thomas before the crucifix, 1629", "w": 960, "h": 867, "credit": "Public domain, via Wikimedia Commons. A modern colouring of a photograph; the painting was lost in Berlin in 1945." },
+  "velazquez": { "caption": "Velázquez, The Temptation of St. Thomas, 1632", "w": 800, "h": 956, "credit": "Public domain, via Wikimedia Commons." },
+  "angelico2": { "caption": "Fra Angelico, The Virgin and Child with St. Dominic and St. Thomas", "w": 960, "h": 1003, "credit": "Public domain, via Wikimedia Commons. The portrait in the header is a detail of this picture." },
+  "taddeo": { "caption": "Taddeo di Bartolo, St. Thomas presents the office of Corpus Christi", "w": 960, "h": 1056, "credit": "Photograph by Sailko, via Wikimedia Commons.", "licence": "CC BY 3.0", "url": "https://creativecommons.org/licenses/by/3.0/" },
+  "albert": { "caption": "St. Albert the Great teaching, woodcut", "w": 960, "h": 1502, "credit": "Wellcome Collection, L0001625, via Wikimedia Commons.", "licence": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+  "cajetan": { "caption": "Thomas de Vio, Cardinal Cajetan, engraving by Brühl", "w": 960, "h": 1534, "credit": "Public domain, via Wikimedia Commons." },
+  "cajluther": { "caption": "Cajetan questions Luther, sixteenth-century woodcut", "w": 960, "h": 637, "credit": "Public domain, via Wikimedia Commons." },
+  "cano": { "caption": "Melchor Cano, engraved by Esteban Boix, 1791", "w": 960, "h": 1350, "credit": "Public domain, via Wikimedia Commons." },
+  "soto": { "caption": "Domingo de Soto, De iustitia et iure, Venice, 1568", "w": 960, "h": 1367, "credit": "Fondazione Mansutti, public domain, via Wikimedia Commons." }
+}

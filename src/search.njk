@@ -1,0 +1,8 @@
+---
+layout: base.njk
+title: Search
+---
+{% import "macros.njk" as m %}
+{{ m.crumbs([], title) }}<h1>{{ title }}</h1>
+<form id="search" role="search" data-index="{{ '/search.json' | htmlBaseUrl }}"><label for="q">Search by word, author or citation, such as “q. 2, a. 3”</label><div><input id="q" name="q" type="search" autocomplete="off"><button>Search</button></div></form>
+<p id="count" role="status"></p><ul class="plain" id="results"></ul><noscript><p>Search needs JavaScript. The menu lists every section.</p></noscript>

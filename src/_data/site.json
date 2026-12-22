@@ -1,0 +1,90 @@
+{
+  "name": "Thomistic Dispositions",
+  "tagline": "Notes, disputations and a library in the school of St. Thomas Aquinas",
+  "topics": [
+    {
+      "id": "god",
+      "name": "God",
+      "ref": "Summa I, qq. 2–43",
+      "sub": "Existence, simplicity, the divine names"
+    },
+    {
+      "id": "creation",
+      "name": "Creation",
+      "ref": "Summa I, qq. 44–49, 103–119",
+      "sub": "Causality, evil, providence"
+    },
+    {
+      "id": "soul",
+      "name": "Man and knowledge",
+      "ref": "Summa I, qq. 75–102",
+      "sub": "Soul, intellect, free choice"
+    },
+    {
+      "id": "morals",
+      "name": "Morals and law",
+      "ref": "Summa I-II, qq. 1–108",
+      "sub": "Last end, virtue, law"
+    },
+    {
+      "id": "grace",
+      "name": "Grace",
+      "ref": "Summa I-II, qq. 109–114",
+      "sub": "Need, efficacy, merit"
+    },
+    {
+      "id": "christ",
+      "name": "Christ and sacraments",
+      "ref": "Summa III",
+      "sub": "Incarnation, Eucharist"
+    }
+  ],
+  "refutationKinds": [
+    {
+      "id": "answered",
+      "name": "Objections answered",
+      "intro": "Objections brought against St. Thomas and his school, with replies."
+    },
+    {
+      "id": "refuted",
+      "name": "Positions refuted",
+      "intro": "Positions that St. Thomas and his school reject, stated fairly and then examined."
+    }
+  ],
+  "bookKinds": [
+    {
+      "id": "st-thomas",
+      "name": "Works of St. Thomas"
+    },
+    {
+      "id": "commentators",
+      "name": "Commentators"
+    },
+    {
+      "id": "manuals",
+      "name": "Manuals"
+    },
+    {
+      "id": "modern-studies",
+      "name": "Modern studies"
+    }
+  ],
+  "noteCategories": [
+    {
+      "id": "metaphysics",
+      "name": "Metaphysics"
+    },
+    {
+      "id": "philosophy-of-nature",
+      "name": "Philosophy of nature"
+    },
+    {
+      "id": "ethics",
+      "name": "Ethics"
+    },
+    {
+      "id": "logic",
+      "name": "Logic"
+    }
+  ]
+}

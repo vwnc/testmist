@@ -1,0 +1,16 @@
+---
+layout: base.njk
+pagination:
+  data: site.topics
+  size: 1
+  alias: t
+permalink: "/syllogisms/{{ t.id }}/"
+section: syllogisms
+eleventyComputed:
+  title: "Syllogisms: {{ t.name }}"
+---
+{% import "macros.njk" as m %}
+{{ m.crumbs([['Syllogisms','/syllogisms/']], t.name) }}<h1>{{ t.name }}</h1>
+{% if t.id == 'christ' %}{{ m.pic(pictures,'taddeo','right') }}{% elif t.id == 'morals' %}{{ m.pic(pictures,'soto','right') }}{% endif %}<p>{{ t.sub }}. <i>{{ t.ref }}</i></p>
+{% set l = collections.syllogisms | where('topic', t.id) %}{% set unchecked = l | where('checked', false) %}{{ m.draft(unchecked.length == 0) }}
+{% for s in l %}{{ m.syl(s, collections.refutations) }}{% else %}<p>Nothing here yet.</p>{% endfor %}

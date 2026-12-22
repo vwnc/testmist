@@ -1,0 +1,10 @@
+---
+layout: base.njk
+---
+{% import "macros.njk" as m %}{% set c = site.noteCategories | named(category) %}
+{{ m.crumbs([['Notes','/notes/'],[c.name,'/notes/' + category + '/']], title) }}
+<h1>{{ title }}</h1>
+{{ m.draft(checked) }}
+{{ content | safe }}
+{% if related %}{% set r = collections.refutations | bySlug(related) %}<h2>See also</h2><ul><li>Refutation: <a href="{{ r.url }}">{{ r.data.title }}</a></li></ul>{% endif %}
+<p class="turn"><a href="/notes/{{ category }}/">‹ {{ c.name }}</a></p>

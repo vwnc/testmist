@@ -1,0 +1,10 @@
+---
+layout: base.njk
+title: Books by topic
+section: library
+---
+{% import "macros.njk" as m %}
+{{ m.crumbs([['Library','/library/']], title) }}<h1>{{ title }}</h1>
+<p class="jump">Go to: <a href="#general">General works</a>{% for t in site.topics %} · <a href="#{{ t.id }}">{{ t.name }}</a>{% endfor %}</p>
+<h2 id="general">General works and manuals</h2><p>These cover the whole range of topics.</p>{{ m.books(books | onTopic('general')) }}
+{% for t in site.topics %}<h2 id="{{ t.id }}">{{ t.name }}</h2>{{ m.books(books | onTopic(t.id)) }}{% endfor %}

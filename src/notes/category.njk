@@ -1,0 +1,14 @@
+---
+layout: base.njk
+pagination:
+  data: site.noteCategories
+  size: 1
+  alias: c
+permalink: "/notes/{{ c.id }}/"
+section: notes
+eleventyComputed:
+  title: "Notes: {{ c.name }}"
+---
+{% import "macros.njk" as m %}
+{{ m.crumbs([['Notes','/notes/']], c.name) }}<h1>{{ c.name }}</h1>
+{% for n in collections.notes | where('category', c.id) %}<h2><a href="{{ n.url }}">{{ n.data.title }}</a></h2>{{ n.content | safe }}{% endfor %}
