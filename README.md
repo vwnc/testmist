@@ -1,20 +1,26 @@
-# Thomistic Dispositions
+# thomistic dispositions
 
-A static site built with [Eleventy](https://www.11ty.dev/). Needs Node 18 or later.
+a static site of refutations, syllogisms, books and notes in the school of st. thomas. built with [eleventy](https://www.11ty.dev/).
 
+## run it
+
+needs [node](https://nodejs.org/) 18 or later.
+
+    git clone https://github.com/vwnc/testmist
+    cd testmist
     npm install
-    npm start        # preview at http://localhost:8080
-    npm run build    # writes the finished site to _site/
+    npm start
 
-## Adding content
+then open http://localhost:8080. `npm run build` writes the finished site to `_site/`.
 
-- **Refutation:** copy a file in `src/refutations/`. `kind` is `answered` or `refuted`.
-- **Syllogism:** copy a file in `src/syllogisms/`.
-- **Note:** copy a file in `src/notes/`.
-- **Book:** add an entry to `src/_data/books.json`. Use the topic `general` for a work that covers everything, and add `"link"` to make the title clickable.
+## add to it
 
-Topics, note categories and the site name are in `src/_data/site.json`. The menu, lists and search update themselves. A misspelled topic or category stops the build and names the file.
+- **refutation, syllogism or note:** copy a file in `src/refutations/`, `src/syllogisms/` or `src/notes/`.
+- **book:** add an entry to `src/_data/books.json`. use the topic `general` if it covers everything.
+- **topics, categories, site name:** edit `src/_data/site.json`. a misspelled topic stops the build and names the file.
 
-Entries show a "Draft" line until you set `checked: true`, once their citations have been verified.
+entries say "draft" until you set `checked: true`.
 
-Picture captions and credits are in `src/_data/pictures.json`.
+## credits
+
+pictures: `src/_data/pictures.json`. fonts: gelasio and im fell english, sil open font license, in `src/fonts/`.
